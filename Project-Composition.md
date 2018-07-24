@@ -1,4 +1,3 @@
-## Introduction
 This project is composed of 4 Web Service and 1 Console Application, it follow the description of every package:
 
 * **dsl** - _Data Service Layer_: responsible for handling all data related requests. Mainly, services in
