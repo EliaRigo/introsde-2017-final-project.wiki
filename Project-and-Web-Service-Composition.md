@@ -14,3 +14,6 @@ layer receives requests from layers above (Process Centric Layer in particular f
 * **asl** - _Adapter Service Layer_: these services link the application to the outside world in terms of data. This layer extracts, fetches data from various different data sources. In particular for my Web Service I decided to move the Suggestion part in this Layer since a futher improvement could be the integration of external application like: weather forecast, external booking site (eventbrite, one-ticket, meetup, etc.) to better improve the suggestion.
 
 **Note**: For this Web Service I choose that the user can not "dialogue" directly to the Data Service Layer, but every call is managed by Process Centric Layer, this guarantee design flexibility, security, and scalability.
+
+## Web Service Architecture
+![Web Service Architecture](https://i.imgur.com/Vy3cY5m.png)
