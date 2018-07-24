@@ -1,5 +1,3 @@
-# Introsde-2017-final-project Documentation
-
 ## Repository Information
 This is the documentation for the final project of the course "Introduction to Service Design and Engineering 2017/2018" University of Trento. 
 
