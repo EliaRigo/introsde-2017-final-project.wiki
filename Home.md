@@ -13,3 +13,6 @@ In summary, the scope of this project is to develop an application for the Munic
 * Promote activities related to popular preferences 
 * Improving the general well being of the town
 
+## Wiki Index
+* Home
+* [Project Composition](https://github.com/EliaRigo/introsde-2017-final-project/wiki/Project-composition) 
