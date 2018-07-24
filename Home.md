@@ -14,4 +14,4 @@ In summary, the scope of this project is to develop an application for the Munic
 ## Wiki Index
 * Home
 * [Database](https://github.com/EliaRigo/introsde-2017-final-project/wiki/Database)
-* [Project Composition](https://github.com/EliaRigo/introsde-2017-final-project/wiki/Project-Composition) 
+* [Project Composition](https://github.com/EliaRigo/introsde-2017-final-project/wiki/Project-and-Web-Service-Composition) 
