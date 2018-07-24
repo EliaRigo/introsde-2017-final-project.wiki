@@ -1,0 +1,9 @@
+# Introsde-2017-final-project Documentation
+## Repository Information
+This is the documentation for the final project of the course "Introduction to Service Design and Engineering 2017/2018" University of Trento. 
+## Project description
+The aim of the project is to develop
+In summary, the scope of this project is to develop an application for the Municipality of Trento. With this Web Service it is possible to:
+* Understand what are citiezens preferences of their citizens
+* Promote activities related to popular preferences 
+* Improving the general well being of the town
