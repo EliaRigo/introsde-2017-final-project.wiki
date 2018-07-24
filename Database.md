@@ -27,15 +27,15 @@
 * Password _string_
 
 ### Activity
-* IdActivity *PK* _int_
-* IdItem *FK* _int_ _<Item.IdItem>_
-* IdPerson *FK* _int_ _<Person.IdPerson>_
+* IdActivity **PK** _int_
+* IdItem **FK** _int_ _<Item.IdItem>_
+* IdPerson **FK** _int_ _<Person.IdPerson>_
 * Date _date_
 * Evaluation _int_
 
 ### Suggestion
-* IdSuggestion *PK* int
-* IdPerson *FK* _int_ _<Person.IdPerson>_
-* IdItem *FK* _int_ _<Item.IdItem>_
+* IdSuggestion **PK** int
+* IdPerson **FK** _int_ _<Person.IdPerson>_
+* IdItem **FK** _int_ _<Item.IdItem>_
 * DateAdded _date_
 * Evaluation _int_
