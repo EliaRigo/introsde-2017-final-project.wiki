@@ -103,11 +103,26 @@ Here there is a general overiew of the API of the project:
 &nbsp;&nbsp;`"idPerson": 257,`<br/>
 `}`<br/>
 
-
-
-
-
-
-
+#### Get list of suggestion
+* **GET** _< pcsl-URL >_ /general/person/{id_person}/suggestion<br/>
+`[`<br/>
+&nbsp;&nbsp;`{`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;`"dateAdded": "2018-09-02",`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;`"evaluation": 6,`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;`"idItem": 375,`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;`"idPerson": 257,`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;`"idSuggestion": 382`<br/>
+&nbsp;&nbsp;`}`<br/>
+`]`<br/>
 
 ## ADMIN
+#### Add new item
+* **POST** _< pcsl-URL >_ /general/item<br/>
+`{`<br/>
+&nbsp;&nbsp;`"name": "Kick-boxing",`<br/>
+&nbsp;&nbsp;`"description": "Kick-boxing in S. Bartolomeo gym",`<br/>
+&nbsp;&nbsp;`"date": "2018-06-01 - 2018-09-30",`<br/>
+&nbsp;&nbsp;`"hourStart": "20:00",`<br/>
+&nbsp;&nbsp;`"hourEnd": "21:00",`<br/>
+&nbsp;&nbsp;`"idDomain": 371`<br/>
+`}`<br/>
