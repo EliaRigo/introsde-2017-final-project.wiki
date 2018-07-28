@@ -126,3 +126,34 @@ Here there is a general overiew of the API of the project:
 &nbsp;&nbsp;`"hourEnd": "21:00",`<br/>
 &nbsp;&nbsp;`"idDomain": 371`<br/>
 `}`<br/>
+
+#### Add new domain
+* **POST** _< pcsl-URL >_ /general/domain<br/>
+`{`<br/>
+&nbsp;&nbsp;`"name": "Martial Arts"`<br/>
+`}`<br/>
+
+#### Update item
+* **PUT** _< pcsl-URL >_ /general/item<br/>
+`{`<br/>
+&nbsp;&nbsp;`"idItem": 371,`<br/>
+&nbsp;&nbsp;`"name": "Karate",`<br/>
+&nbsp;&nbsp;`"description": "Karate in S. Bartolomeo gym",`<br/>
+&nbsp;&nbsp;`"date": "2018-06-01 - 2018-10-30",`<br/>
+&nbsp;&nbsp;`"hourStart": "20:30",`<br/>
+&nbsp;&nbsp;`"hourEnd": "21:30",`<br/>
+&nbsp;&nbsp;`"idDomain": 371`<br/>
+`}`<br/>
+
+#### Update domain
+* **PUT** _< pcsl-URL >_ /general/domain<br/>
+`{`<br/>
+&nbsp;&nbsp;`"idDomain": "Martial Art"`<br/>
+&nbsp;&nbsp;`"name": "Japanese Martial Art"`<br/>
+`}`<br/>
+
+#### Delete item
+* **DELETE** _< pcsl-URL >_ /general/item/{id_item}<br/>
+
+#### Delete domain
+* **DELETE** _< pcsl-URL >_ /general/domain/{id_domain}<br/>
