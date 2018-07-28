@@ -19,7 +19,7 @@ Here there is a general overiew of the API of the project:
 &nbsp;&nbsp;&nbsp;&nbsp;`"password": "password123"`<br/>
 `}`
 #### List of my activity 
-* **GET** _< pcsl-URL >_ /general/person/{id}/activity<br/>
+* **GET** _< pcsl-URL >_ /general/person/{id_person}/activity<br/>
 `[`<br/>
 &nbsp;&nbsp;`{`<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;`"idActivity": 412,`<br/>
@@ -49,6 +49,7 @@ Here there is a general overiew of the API of the project:
 `]`<br/>
 
 #### List of available items
+* **GET** _< pcsl-URL >_ /general/item<br/>
 `[`<br/>
 &nbsp;&nbsp;`{`<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;`"idItem": 373,`<br/>
@@ -61,14 +62,46 @@ Here there is a general overiew of the API of the project:
 &nbsp;&nbsp;`}`<br/>
 `]`<br/>
 
+#### Adding of new Activity
+* **POST** _< pcsl-URL >_ /general/activity<br/>
+`{`<br/>
+&nbsp;&nbsp;`"idPerson": 257,`<br/>
+&nbsp;&nbsp;`"idItem": 374,`<br/>
+&nbsp;&nbsp;`"date": "2018-09-01",`<br/>
+&nbsp;&nbsp;`"evaluation": 7,`<br/>
+`}`<br/>
 
+#### Deleting my Activity
+* **DELETE** _< pcsl-URL >_ /general/activity/{id_activity}<br/>
 
+#### Update my Activity
+* **PUT** _< pcsl-URL >_ /general/activity/{id_activity}<br/>
+`{`<br/>
+&nbsp;&nbsp;`"idActivity": 412,`<br/>
+&nbsp;&nbsp;`"idPerson": 257,`<br/>
+&nbsp;&nbsp;`"idItem": 374,`<br/>
+&nbsp;&nbsp;`"date": "2018-09-05",`<br/>
+&nbsp;&nbsp;`"evaluation": 10,`<br/>
+`}`<br/>
 
+#### Calculate Suggestion
+* **GET** _< pcsl-URL >_ /general/person/{id_person}/calculate-suggestion<br/>
+`{`<br/>
+&nbsp;&nbsp;`"dateAdded": "2018-07-28",`<br/>
+&nbsp;&nbsp;`"evaluation": -1, #It is only a suggestion it will be added in a second call`<br/>
+&nbsp;&nbsp;`"idItem": 373,`<br/>
+&nbsp;&nbsp;`"idPerson": 257,`<br/>
+&nbsp;&nbsp;`"idSuggestion": 0 #It is only a suggestion it will be added in a second call`<br/>
+`}`<br/>
 
-
-
-
-
+#### Save Suggestion
+* **POST** _< pcsl-URL >_ /general/suggestion<br/>
+`{`<br/>
+&nbsp;&nbsp;`"dateAdded": "2018-07-28",`<br/>
+&nbsp;&nbsp;`"evaluation": 10,`<br/>
+&nbsp;&nbsp;`"idItem": 373,`<br/>
+&nbsp;&nbsp;`"idPerson": 257,`<br/>
+`}`<br/>
 
 
 
