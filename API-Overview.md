@@ -39,4 +39,42 @@ Here there is a general overiew of the API of the project:
 &nbsp;&nbsp;`}`<br/>
 `]`<br/>
 
+#### List of available domains
+* **GET** _< pcsl-URL >_ /general/domain<br/>
+`[`<br/>
+&nbsp;&nbsp;`{`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;`"idDomain": 370,`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;`"name": "Outdoor"`<br/>
+&nbsp;&nbsp;`}`<br/>
+`]`<br/>
+
+#### List of available items
+`[`<br/>
+&nbsp;&nbsp;`{`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;`"idItem": 373,`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;`"name": "Jogging",`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;`"description": "Jogging near MUSE",`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;`"date": "2018-06-01 - 2018-09-30",`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;`"hourStart": "18:00",`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;`"hourEnd": "19:00",`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;`"idDomain": 370`<br/>
+&nbsp;&nbsp;`}`<br/>
+`]`<br/>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 ## ADMIN
