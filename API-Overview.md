@@ -62,7 +62,7 @@ Here there is a general overiew of the API of the project:
 &nbsp;&nbsp;`}`<br/>
 `]`<br/>
 
-#### Adding of new Activity
+#### Adding of new activity
 * **POST** _< pcsl-URL >_ /general/activity<br/>
 `{`<br/>
 &nbsp;&nbsp;`"idPerson": 257,`<br/>
@@ -71,10 +71,10 @@ Here there is a general overiew of the API of the project:
 &nbsp;&nbsp;`"evaluation": 7,`<br/>
 `}`<br/>
 
-#### Deleting my Activity
+#### Deleting my activity
 * **DELETE** _< pcsl-URL >_ /general/activity/{id_activity}<br/>
 
-#### Update my Activity
+#### Update my activity
 * **PUT** _< pcsl-URL >_ /general/activity/{id_activity}<br/>
 `{`<br/>
 &nbsp;&nbsp;`"idActivity": 412,`<br/>
@@ -84,7 +84,7 @@ Here there is a general overiew of the API of the project:
 &nbsp;&nbsp;`"evaluation": 10,`<br/>
 `}`<br/>
 
-#### Calculate Suggestion
+#### Calculate suggestion
 * **GET** _< pcsl-URL >_ /general/person/{id_person}/calculate-suggestion<br/>
 `{`<br/>
 &nbsp;&nbsp;`"dateAdded": "2018-07-28",`<br/>
@@ -94,7 +94,7 @@ Here there is a general overiew of the API of the project:
 &nbsp;&nbsp;`"idSuggestion": 0 #It is only a suggestion it will be added in a second call`<br/>
 `}`<br/>
 
-#### Save Suggestion
+#### Save suggestion
 * **POST** _< pcsl-URL >_ /general/suggestion<br/>
 `{`<br/>
 &nbsp;&nbsp;`"dateAdded": "2018-07-28",`<br/>
